@@ -1,17 +1,36 @@
 [
   {
-    "sha": "HEAD",
+    "sha": "beb2d2dc8b0c82e00b952ab5b6ce9eaf8ab29f25",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-08T05:18:22.000Z",
       "message": "Creacion del proyecto",
-      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/beb2d2dc8b0c82e00b952ab5b6ce9eaf8ab29f25"
     },
     "stats": {
       "total": 17,
       "additions": 1,
       "deletions": 16,
       "date": "2025-09-08"
+    },
+    "coverage": 0,
+    "test_count": 0,
+    "failed_tests": 0,
+    "conclusion": "neutral"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-10T04:34:32.000Z",
+      "message": "feat: Permite Seleccionar y mostrar Fecha de ingreso",
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+    },
+    "stats": {
+      "total": 17,
+      "additions": 8,
+      "deletions": 9,
+      "date": "2025-09-10"
     },
     "coverage": 0,
     "test_count": 0,
