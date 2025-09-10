@@ -1,3 +1,4 @@
+import { validarFechas } from "./estacionamiento";
 
 describe("Estacionamiento", () => {
     it("deberia mostrar error de no tener las fechas sentido", () => {
@@ -5,6 +6,3 @@ describe("Estacionamiento", () => {
     });  
 });
 
-function validarFechas(fechaIngreso, fechaSalida) {
-    return "Error: La fecha de salida no puede ser anterior a la fecha de ingreso";  
-}

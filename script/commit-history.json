@@ -57,12 +57,12 @@
     "conclusion": "neutral"
   },
   {
-    "sha": "HEAD",
+    "sha": "4baa744390dea94050b54fdf94a0a94de0c739f9",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-10T05:17:03.000Z",
       "message": "feat: valida que las fechas sean correctas",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/4baa744390dea94050b54fdf94a0a94de0c739f9"
     },
     "stats": {
       "total": 10,
@@ -71,6 +71,25 @@
       "date": "2025-09-10"
     },
     "coverage": 0,
+    "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-10T05:20:11.000Z",
+      "message": "refactor: Se movio la funcion Validar fechas y se implemento en la interfaz de usuario",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 13,
+      "additions": 8,
+      "deletions": 5,
+      "date": "2025-09-10"
+    },
+    "coverage": 100,
     "test_count": 1,
     "failed_tests": 0,
     "conclusion": "success"

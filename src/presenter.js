@@ -1,4 +1,4 @@
-
+import { validarFechas } from "./estacionamiento.js";
 
 const first = document.querySelector("#primer-numero");
 const second = document.querySelector("#segundo-numero");
@@ -12,6 +12,6 @@ form.addEventListener("submit", (event) => {
 
   const fechaIngresoValue = fechaIngreso.value;
   const fechaSalidaValue = fechaSalida.value;
-  div.textContent = `Fecha de ingreso: ${fechaIngresoValue}, y Fecha de salida: ${fechaSalidaValue}`;
+  div.textContent = validarFechas(fechaIngresoValue, fechaSalidaValue);
 
 });
