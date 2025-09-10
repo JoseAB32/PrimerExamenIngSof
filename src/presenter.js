@@ -5,11 +5,13 @@ const second = document.querySelector("#segundo-numero");
 const form = document.querySelector("#sumar-form");
 const div = document.querySelector("#resultado-div");
 const fechaIngreso = document.querySelector("#fechaIngreso");
+const fechaSalida = document.querySelector("#FechaSalida");
 
-form.addEventListener("change", (event) => {
+form.addEventListener("submit", (event) => {
   event.preventDefault();
 
   const fechaIngresoValue = fechaIngreso.value;
-  div.textContent = `Fecha de ingreso: ${fechaIngresoValue}`;
+  const fechaSalidaValue = fechaSalida.value;
+  div.textContent = `Fecha de ingreso: ${fechaIngresoValue}, y Fecha de salida: ${fechaSalidaValue}`;
 
 });
