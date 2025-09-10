@@ -38,12 +38,12 @@
     "conclusion": "neutral"
   },
   {
-    "sha": "HEAD",
+    "sha": "7738fd47bf20299302414de76a9770264922b41b",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-10T04:46:53.000Z",
       "message": "feat: Permite Seleccionar y mostrar Fecha de salida",
-      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/7738fd47bf20299302414de76a9770264922b41b"
     },
     "stats": {
       "total": 11,
@@ -55,5 +55,24 @@
     "test_count": 0,
     "failed_tests": 0,
     "conclusion": "neutral"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-10T05:17:03.000Z",
+      "message": "feat: valida que las fechas sean correctas",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 10,
+      "additions": 10,
+      "deletions": 0,
+      "date": "2025-09-10"
+    },
+    "coverage": 0,
+    "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
   }
 ]
