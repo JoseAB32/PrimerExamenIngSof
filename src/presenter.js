@@ -1,9 +1,9 @@
 import { validarFechas, montoTotal } from "./estacionamiento.js";
 
-const first = document.querySelector("#primer-numero");
-const second = document.querySelector("#segundo-numero");
+
 const form = document.querySelector("#sumar-form");
-const div = document.querySelector("#resultado-div");
+const total = document.querySelector("#total-div");
+const validacion = document.querySelector("#validacion-div");
 const fechaIngreso = document.querySelector("#fechaIngreso");
 const fechaSalida = document.querySelector("#FechaSalida");
 
@@ -12,6 +12,8 @@ form.addEventListener("submit", (event) => {
 
   const fechaIngresoValue = fechaIngreso.value;
   const fechaSalidaValue = fechaSalida.value;
-  div.textContent = "El precio a pagar es: " + montoTotal(fechaIngresoValue, fechaSalidaValue);
-
+  validacion.textContent = validarFechas(fechaIngresoValue, fechaSalidaValue);
+  if (validacion.textContent === "Fechas correctas") {
+    total.textContent = `Total a pagar: ${montoTotal(fechaIngresoValue, fechaSalidaValue)} Bs.`;
+  } 
 });
