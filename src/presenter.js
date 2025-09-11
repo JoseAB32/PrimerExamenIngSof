@@ -20,7 +20,13 @@ form.addEventListener("submit", (event) => {
   event.preventDefault();
   const fechaIngresoValue = fechaIngreso.value;
   const fechaSalidaValue = fechaSalida.value;
-  validacion.textContent = validarFechas(fechaIngresoValue, fechaSalidaValue);
+  
+  if (ticketPerdido.checked) {
+    validacion.textContent = "Fechas correctas";
+  } else {
+    validacion.textContent = validarFechas(fechaIngresoValue, fechaSalidaValue);
+  }
+
   if (validacion.textContent === "Fechas correctas") {
     total.textContent = `Total a pagar: ${montoTotal(fechaIngresoValue, fechaSalidaValue)} Bs.`;
   } 

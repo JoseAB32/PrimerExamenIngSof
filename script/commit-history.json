@@ -323,16 +323,35 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "9f8c5db5addf616121d2d860796c08cbb0135808",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T04:45:25.000Z",
       "message": "feat: Se implemento checkbox, para ticket perido, de marcarse bloquea el formulario",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/9f8c5db5addf616121d2d860796c08cbb0135808"
     },
     "stats": {
       "total": 13,
       "additions": 12,
+      "deletions": 1,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 8,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T04:49:49.000Z",
+      "message": "refact: No se llama a avalidar fechas si se marca el checkbox",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 8,
+      "additions": 7,
       "deletions": 1,
       "date": "2025-09-11"
     },
