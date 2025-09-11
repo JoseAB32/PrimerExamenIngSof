@@ -16,5 +16,9 @@ describe("Estacionamiento", () => {
     it("Deberia devovler el precio base por mas de una hora del dia", () => {
        expect(montoDia("2024-06-09T10:00", "2024-06-09T14:00")).toBe(40);
     });
+
+    it("Deberia contar una hora mas de pasarse aunque sea con un minuto", () => {
+       expect(montoDia("2024-06-09T10:00", "2024-06-09T14:15")).toBe(50);
+    });
 });
 

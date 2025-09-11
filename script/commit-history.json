@@ -152,12 +152,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "e66999dac0fab8dcd24fd3b53ff5b6f7f5ff9583",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T02:49:48.000Z",
       "message": "refactor: Se mejoro la funcion de montoDia, el claculo de horas",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/e66999dac0fab8dcd24fd3b53ff5b6f7f5ff9583"
     },
     "stats": {
       "total": 2,
@@ -167,6 +167,25 @@
     },
     "coverage": 100,
     "test_count": 4,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T03:05:58.000Z",
+      "message": "feat: Ahora si ocupa una parte de la siguiente hora, se redondea para arriba y se ccobra una hora mas",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 11,
+      "additions": 9,
+      "deletions": 2,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 5,
     "failed_tests": 0,
     "conclusion": "success"
   }
