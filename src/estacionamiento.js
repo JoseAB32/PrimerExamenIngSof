@@ -56,7 +56,7 @@ function montoTotal(fechaIngreso, fechaSalida, ticketPerdido = false) {
     let { horasNocturnas, horasDiurnas } = calcularHoras(actual, finDia);
     let monto = montoDia(horasDiurnas, horasNocturnas, ticketPerdido);
 
-    cadena += actual.getDate() + "/" + (actual.getMonth()) + "/" + actual.getFullYear() + ": " + monto + "\n";
+    cadena += actual.getDate() + "/" + (actual.getMonth()+1) + "/" + actual.getFullYear() + ": " + monto + "\n";
     total += monto;
 
     actual = new Date(inicioDia);
