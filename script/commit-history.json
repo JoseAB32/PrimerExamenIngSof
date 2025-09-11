@@ -456,12 +456,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "0904de9de20679b448f4d4224cae6ad85d808cc6",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T06:29:29.000Z",
       "message": "fix: corregir pruebas de tarifas nocturnas y combinadas en los tests",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/0904de9de20679b448f4d4224cae6ad85d808cc6"
     },
     "stats": {
       "total": 4,
@@ -471,6 +471,25 @@
     },
     "coverage": 100,
     "test_count": 10,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T06:37:46.000Z",
+      "message": "feat: ahora saca reporte diario y total  al final",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 45,
+      "additions": 37,
+      "deletions": 8,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 11,
     "failed_tests": 0,
     "conclusion": "success"
   }

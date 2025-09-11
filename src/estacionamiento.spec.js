@@ -40,5 +40,11 @@ describe("Estacionamiento", () => {
     it("Deberia cobrar maximo 50 diario", () => {
        expect(montoTotal("2024-06-09T01:00", "2024-06-09T23:00")).toBe("9/5/2024: 50");
     });
+
+    it("Deberia generar reporte multi-dia con total acumulado", () => {
+       expect(montoTotal("2024-06-09T00:00", "2024-06-11T23:59")).toBe(
+       "9/5/2024: 50\n10/5/2024: 50\n11/5/2024: 50\nTotal: 150"
+      );
+});
 });
 

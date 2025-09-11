@@ -37,15 +37,38 @@ function montoDia(horasDiurnas, horasNocturnas) {
 }
 
 function montoTotal(fechaIngreso, fechaSalida, ticketPerdido = false) {
-    const ingreso = new Date(fechaIngreso);
-    const salida = new Date(fechaSalida);
-    let {horasNocturnas, horasDiurnas} = calcularHoras(ingreso, salida);
-    if (ticketPerdido) {
-        return  "Por Perdida de Ticket: 80"; 
-    }
+  const ingreso = new Date(fechaIngreso);
+  const salida = new Date(fechaSalida);
+  if (ticketPerdido) {
+    return "Por Perdida de Ticket: 80";
+  }
+  let actual = new Date(ingreso);
+  let cadena = "";
+  let total = 0;
+  let mismoDia = ingreso.toDateString() === salida.toDateString();
 
-    let res = ingreso.getDate()+"/"+ingreso.getMonth()+"/"+ingreso.getFullYear()+": "+ montoDia(horasDiurnas, horasNocturnas, ticketPerdido); 
-    return res; 
+  while (actual < salida) {
+    let inicioDia = new Date(actual);
+    inicioDia.setHours(0, 0, 0, 0);
+    let finDia = new Date(inicioDia);
+    finDia.setHours(23, 59, 59, 999);
+    if (finDia > salida) finDia = salida;
+    let { horasNocturnas, horasDiurnas } = calcularHoras(actual, finDia);
+    let monto = montoDia(horasDiurnas, horasNocturnas, ticketPerdido);
+
+    cadena += actual.getDate() + "/" + (actual.getMonth()) + "/" + actual.getFullYear() + ": " + monto + "\n";
+    total += monto;
+
+    actual = new Date(inicioDia);
+    actual.setDate(actual.getDate() + 1);
+  }
+
+  if (!mismoDia) {
+    cadena += "Total: " + total;
+  }
+  return cadena.trim();
 }
+
+
 
 export { validarFechas, montoTotal, montoDia };
