@@ -36,5 +36,9 @@ describe("Estacionamiento", () => {
     it("Deberia cobrar 80 Bs si se perdio el ticket", () => {
        expect(montoTotal("2024-06-09T10:00", "2024-06-09T11:00", true)).toBe(80);
     });
+
+    it("Deberia cobrar maximo 50 diario", () => {
+       expect(montoTotal("2024-06-09T01:00", "2024-06-09T23:00")).toBe(50);
+    });
 });
 

@@ -361,12 +361,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "612501be9c6f7a2d59a08ef924b86175b4678511",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T04:54:11.000Z",
       "message": "feat: De eprderse el ticket, se cobra 80 de manera directa",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/612501be9c6f7a2d59a08ef924b86175b4678511"
     },
     "stats": {
       "total": 16,
@@ -376,6 +376,25 @@
     },
     "coverage": 100,
     "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T05:00:44.000Z",
+      "message": "feat: ahora cobra como maximo diario 50 Bs",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 11,
+      "additions": 10,
+      "deletions": 1,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 10,
     "failed_tests": 0,
     "conclusion": "success"
   }

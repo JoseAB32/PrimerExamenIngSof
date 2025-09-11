@@ -34,7 +34,12 @@ function montoTotal(fechaIngreso, fechaSalida, ticketPerdido = false) {
     if(ticketPerdido) {
         return 80;
     } else {
-        return (horasDiurnas * 10) + (horasNocturnas * 6);
+        let total = (horasDiurnas * 10) + (horasNocturnas * 6);
+        if(total > 50) {
+            return 50;
+        } else {
+            return total;
+        }
     }   
 }
 
