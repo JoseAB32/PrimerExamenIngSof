@@ -1,4 +1,4 @@
-import { validarFechas, montoDia } from "./estacionamiento";
+import { validarFechas, montoTotal } from "./estacionamiento";
 
 describe("Estacionamiento", () => {
     it("deberia mostrar error de no tener las fechas sentido", () => {
@@ -10,27 +10,27 @@ describe("Estacionamiento", () => {
     });
 
     it("Deberia devovler el precio base por hora del dia", () => {
-       expect(montoDia("2024-06-09T10:00", "2024-06-09T11:00")).toBe(10);
+       expect(montoTotal("2024-06-09T10:00", "2024-06-09T11:00")).toBe(10);
     });
 
     it("Deberia devovler el precio base por mas de una hora del dia", () => {
-       expect(montoDia("2024-06-09T10:00", "2024-06-09T14:00")).toBe(40);
+       expect(montoTotal("2024-06-09T10:00", "2024-06-09T14:00")).toBe(40);
     });
 
     it("Deberia contar una hora mas de pasarse aunque sea con un minuto", () => {
-       expect(montoDia("2024-06-09T10:00", "2024-06-09T14:15")).toBe(50);
+       expect(montoTotal("2024-06-09T10:00", "2024-06-09T14:15")).toBe(50);
     });
 
     it("Deberia cobrar tarifa nocturna de ser entre las 22 y 6(para una sola hora)", () => {
-       expect(montoDia("2024-06-09T22:00", "2024-06-09T23:00")).toBe(6);
+       expect(montoTotal("2024-06-09T22:00", "2024-06-09T23:00")).toBe(6);
     });
 
     it("Deberia cobrar tarifa nocturna de ser entre las 22 y 6(para mas de una hora)", () => {
-       expect(montoDia("2024-06-09T22:00", "2024-06-10T02:00")).toBe(24);
+       expect(montoTotal("2024-06-09T22:00", "2024-06-10T02:00")).toBe(24);
     });
 
     it("Deberia poner combinar tarifas nocturnas y diurnas", () => {
-       expect(montoDia("2024-06-09T21:00", "2024-06-10T02:00")).toBe(34);
+       expect(montoTotal("2024-06-09T21:00", "2024-06-10T02:00")).toBe(34);
     });
 });
 

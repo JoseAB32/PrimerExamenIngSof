@@ -266,17 +266,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "630de387afef8e236f94dc359bda69a958ee1953",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T04:15:26.000Z",
       "message": "feat: Ahora si combina horas diarias y Nocturnas, se cambio la logica, para qeu el calculo de horas, no calcule el precio, solo las horas, asi que es un refact incluido",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/630de387afef8e236f94dc359bda69a958ee1953"
     },
     "stats": {
       "total": 36,
       "additions": 20,
       "deletions": 16,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 8,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T04:18:39.000Z",
+      "message": "refact: Se cambio el nombre de MontoDia a montoTotal, para remanejar la logica en solo esa funcion",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 22,
+      "additions": 11,
+      "deletions": 11,
       "date": "2025-09-11"
     },
     "coverage": 100,

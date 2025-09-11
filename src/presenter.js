@@ -1,4 +1,4 @@
-import { validarFechas, montoDia } from "./estacionamiento.js";
+import { validarFechas, montoTotal } from "./estacionamiento.js";
 
 const first = document.querySelector("#primer-numero");
 const second = document.querySelector("#segundo-numero");
@@ -12,6 +12,6 @@ form.addEventListener("submit", (event) => {
 
   const fechaIngresoValue = fechaIngreso.value;
   const fechaSalidaValue = fechaSalida.value;
-  div.textContent = "El precio a pagar es: " + montoDia(fechaIngresoValue, fechaSalidaValue);
+  div.textContent = "El precio a pagar es: " + montoTotal(fechaIngresoValue, fechaSalidaValue);
 
 });

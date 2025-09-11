@@ -26,7 +26,7 @@ function calcularHoras(ingreso, salida) {
     return { horasNocturnas, horasDiurnas };
 }
 
-function montoDia(fechaIngreso, fechaSalida) {
+function montoTotal(fechaIngreso, fechaSalida) {
     const ingreso = new Date(fechaIngreso);
     const salida = new Date(fechaSalida);
     let {horasNocturnas, horasDiurnas} = calcularHoras(ingreso, salida);
@@ -34,4 +34,4 @@ function montoDia(fechaIngreso, fechaSalida) {
     return horasDiurnas * 10 + horasNocturnas * 6;    
 }
 
-export { validarFechas, montoDia };
+export { validarFechas, montoTotal };
