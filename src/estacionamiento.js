@@ -26,21 +26,25 @@ function calcularHoras(ingreso, salida) {
     return { horasNocturnas, horasDiurnas };
 }
 
-function montoTotal(fechaIngreso, fechaSalida, ticketPerdido = false) {
-    const ingreso = new Date(fechaIngreso);
-    const salida = new Date(fechaSalida);
-    let {horasNocturnas, horasDiurnas} = calcularHoras(ingreso, salida);
-
+function montoDia(horasDiurnas, horasNocturnas, ticketPerdido) {
+    let total = (horasDiurnas * 10) + (horasNocturnas * 6);
     if(ticketPerdido) {
         return 80;
     } else {
-        let total = (horasDiurnas * 10) + (horasNocturnas * 6);
         if(total > 50) {
             return 50;
         } else {
             return total;
         }
-    }   
+    } 
+}
+
+function montoTotal(fechaIngreso, fechaSalida, ticketPerdido = false) {
+    const ingreso = new Date(fechaIngreso);
+    const salida = new Date(fechaSalida);
+    let {horasNocturnas, horasDiurnas} = calcularHoras(ingreso, salida);
+
+    return montoDia(horasDiurnas, horasNocturnas, ticketPerdido); 
 }
 
 export { validarFechas, montoTotal };

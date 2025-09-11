@@ -380,17 +380,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "35503f63a2ac322de0175ad197df08e083195b3c",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T05:00:44.000Z",
       "message": "feat: ahora cobra como maximo diario 50 Bs",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/35503f63a2ac322de0175ad197df08e083195b3c"
     },
     "stats": {
       "total": 11,
       "additions": 10,
       "deletions": 1,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 10,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T05:06:40.000Z",
+      "message": "refact: se paso ifs a una nueva funcion de calculo por un solo dia",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 18,
+      "additions": 11,
+      "deletions": 7,
       "date": "2025-09-11"
     },
     "coverage": 100,
