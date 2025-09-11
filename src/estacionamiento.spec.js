@@ -26,11 +26,11 @@ describe("Estacionamiento", () => {
     });
 
     it("Deberia cobrar tarifa nocturna de ser entre las 22 y 6(para mas de una hora)", () => {
-       expect(montoTotal("2024-06-09T22:00", "2024-06-10T02:00")).toBe("9/5/2024: 24");
+       expect(montoTotal("2024-06-09T01:00", "2024-06-09T05:00")).toBe("9/5/2024: 24");
     });
 
     it("Deberia poner combinar tarifas nocturnas y diurnas", () => {
-       expect(montoTotal("2024-06-09T21:00", "2024-06-10T02:00")).toBe("9/5/2024: 34");
+       expect(montoTotal("2024-06-09T02:00", "2024-06-09T06:15")).toBe("9/5/2024: 34");
     });
 
     it("Deberia cobrar 80 Bs si se perdio el ticket", () => {

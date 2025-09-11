@@ -418,17 +418,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "ddfb80242c7b7307d15c1427804837e85a55a17e",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T05:23:18.000Z",
       "message": "refact: se corrigio las pruebas para el anterior refact",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/ddfb80242c7b7307d15c1427804837e85a55a17e"
     },
     "stats": {
       "total": 21,
       "additions": 11,
       "deletions": 10,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 10,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T05:31:32.000Z",
+      "message": "refact: se corrigio las pruebas para el anterior refact part2",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 4,
+      "additions": 2,
+      "deletions": 2,
       "date": "2025-09-11"
     },
     "coverage": 100,
