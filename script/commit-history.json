@@ -399,17 +399,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "b4527a95d264c5b6f72d26dd9951c1a508bd5aab",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T05:06:40.000Z",
       "message": "refact: se paso ifs a una nueva funcion de calculo por un solo dia",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/b4527a95d264c5b6f72d26dd9951c1a508bd5aab"
     },
     "stats": {
       "total": 18,
       "additions": 11,
       "deletions": 7,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 10,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T05:23:18.000Z",
+      "message": "refact: se corrigio las pruebas para el anterior refact",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 21,
+      "additions": 11,
+      "deletions": 10,
       "date": "2025-09-11"
     },
     "coverage": 100,

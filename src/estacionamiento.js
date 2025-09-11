@@ -44,7 +44,8 @@ function montoTotal(fechaIngreso, fechaSalida, ticketPerdido = false) {
     const salida = new Date(fechaSalida);
     let {horasNocturnas, horasDiurnas} = calcularHoras(ingreso, salida);
 
-    return montoDia(horasDiurnas, horasNocturnas, ticketPerdido); 
+    let res = ingreso.getDate()+"/"+ingreso.getMonth()+"/"+ingreso.getFullYear()+": "+ montoDia(horasDiurnas, horasNocturnas, ticketPerdido); 
+    return res; 
 }
 
-export { validarFechas, montoTotal };
+export { validarFechas, montoTotal, montoDia };

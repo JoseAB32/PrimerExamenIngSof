@@ -10,35 +10,35 @@ describe("Estacionamiento", () => {
     });
 
     it("Deberia devovler el precio base por hora del dia", () => {
-       expect(montoTotal("2024-06-09T10:00", "2024-06-09T11:00")).toBe(10);
+       expect(montoTotal("2024-06-09T10:00", "2024-06-09T11:00")).toBe("9/5/2024: 10");
     });
 
     it("Deberia devovler el precio base por mas de una hora del dia", () => {
-       expect(montoTotal("2024-06-09T10:00", "2024-06-09T14:00")).toBe(40);
+       expect(montoTotal("2024-06-09T10:00", "2024-06-09T14:00")).toBe("9/5/2024: 40");
     });
 
     it("Deberia contar una hora mas de pasarse aunque sea con un minuto", () => {
-       expect(montoTotal("2024-06-09T10:00", "2024-06-09T14:15")).toBe(50);
+       expect(montoTotal("2024-06-09T10:00", "2024-06-09T14:15")).toBe("9/5/2024: 50");
     });
 
     it("Deberia cobrar tarifa nocturna de ser entre las 22 y 6(para una sola hora)", () => {
-       expect(montoTotal("2024-06-09T22:00", "2024-06-09T23:00")).toBe(6);
+       expect(montoTotal("2024-06-09T22:00", "2024-06-09T23:00")).toBe("9/5/2024: 6");
     });
 
     it("Deberia cobrar tarifa nocturna de ser entre las 22 y 6(para mas de una hora)", () => {
-       expect(montoTotal("2024-06-09T22:00", "2024-06-10T02:00")).toBe(24);
+       expect(montoTotal("2024-06-09T22:00", "2024-06-10T02:00")).toBe("9/5/2024: 24");
     });
 
     it("Deberia poner combinar tarifas nocturnas y diurnas", () => {
-       expect(montoTotal("2024-06-09T21:00", "2024-06-10T02:00")).toBe(34);
+       expect(montoTotal("2024-06-09T21:00", "2024-06-10T02:00")).toBe("9/5/2024: 34");
     });
 
     it("Deberia cobrar 80 Bs si se perdio el ticket", () => {
-       expect(montoTotal("2024-06-09T10:00", "2024-06-09T11:00", true)).toBe(80);
+       expect(montoTotal("2024-06-09T10:00", "2024-06-09T11:00", true)).toBe("9/5/2024: 80");
     });
 
     it("Deberia cobrar maximo 50 diario", () => {
-       expect(montoTotal("2024-06-09T01:00", "2024-06-09T23:00")).toBe(50);
+       expect(montoTotal("2024-06-09T01:00", "2024-06-09T23:00")).toBe("9/5/2024: 50");
     });
 });
 
