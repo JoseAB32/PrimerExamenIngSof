@@ -114,12 +114,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "5bfda0ab5f6e249e67d4fdf1ad8ae3e9be54d33c",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T01:45:41.000Z",
       "message": "feat: Calcula la tarifa base diaria para una hora",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/5bfda0ab5f6e249e67d4fdf1ad8ae3e9be54d33c"
     },
     "stats": {
       "total": 13,
@@ -129,6 +129,25 @@
     },
     "coverage": 100,
     "test_count": 3,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T02:30:57.000Z",
+      "message": "feat: Calcula la tarifa base diaria para cualquier numeor de horas, no toma cuenta precio nocturno",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 14,
+      "additions": 11,
+      "deletions": 3,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 4,
     "failed_tests": 0,
     "conclusion": "success"
   }
