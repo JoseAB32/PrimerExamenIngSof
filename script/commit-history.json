@@ -209,12 +209,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "423a5551f6e3f187e09fa505c2287a4cb7bcaf58",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T03:32:53.000Z",
       "message": "feat: Ahora toma en cuenta hora nocturna, no combina con hora dia, solo una hora",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/423a5551f6e3f187e09fa505c2287a4cb7bcaf58"
     },
     "stats": {
       "total": 10,
@@ -224,6 +224,25 @@
     },
     "coverage": 100,
     "test_count": 6,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T03:46:16.000Z",
+      "message": "feat: Ahora toma en cuenta hora nocturna para varias horas, no combina con hora dia",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 15,
+      "additions": 13,
+      "deletions": 2,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 7,
     "failed_tests": 0,
     "conclusion": "success"
   }
