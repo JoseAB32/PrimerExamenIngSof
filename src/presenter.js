@@ -28,6 +28,8 @@ form.addEventListener("submit", (event) => {
   }
 
   if (validacion.textContent === "Fechas correctas") {
-    total.textContent = `Total a pagar: ${montoTotal(fechaIngresoValue, fechaSalidaValue, ticketPerdido.checked)} Bs.`;
+    total.textContent = `REPORTE: ${montoTotal(fechaIngresoValue, fechaSalidaValue, ticketPerdido.checked)} Bs.`;
+    total.style.whiteSpace = "pre-line";                 
+    total.textContent = `Total a pagar:\n${cad} Bs.`;    
   } 
 });

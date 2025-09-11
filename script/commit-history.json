@@ -494,17 +494,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "0940682fd01d20dca8a75724698dd07ca351fb4b",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T06:40:13.000Z",
       "message": "fixed: se corrigio pequeno error, nos e tomaba en cuenta que los meses mepiezan desde 0 en JS",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/0940682fd01d20dca8a75724698dd07ca351fb4b"
     },
     "stats": {
       "total": 18,
       "additions": 9,
       "deletions": 9,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 11,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T06:48:49.000Z",
+      "message": "feat: ahora muestra el reporte y total de forma grafica",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 4,
+      "additions": 3,
+      "deletions": 1,
       "date": "2025-09-11"
     },
     "coverage": 100,
