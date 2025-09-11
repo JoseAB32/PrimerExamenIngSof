@@ -20,5 +20,9 @@ describe("Estacionamiento", () => {
     it("Deberia contar una hora mas de pasarse aunque sea con un minuto", () => {
        expect(montoDia("2024-06-09T10:00", "2024-06-09T14:15")).toBe(50);
     });
+
+    it("Deberia cobrar tarifa nocturna de ser entre las 22 y 6(para una sola hora)", () => {
+       expect(montoDia("2024-06-09T22:00", "2024-06-10T23:00")).toBe(6);
+    });
 });
 

@@ -14,7 +14,11 @@ function montoDia(fechaIngreso, fechaSalida) {
     if (salida.getMinutes() !== 0){
         horasEstacionado = horasEstacionado + 1;
     }
-    console.log(salida);
+
+    if( ingreso.getHours() >= 22 || ingreso.getHours() < 6 ){
+        return 6; 
+    }
+
     return horasEstacionado * 10; 
 }
 
