@@ -10,7 +10,7 @@ function validarFechas(fechaIngreso, fechaSalida) {
 function montoDia(fechaIngreso, fechaSalida) {
     const ingreso = new Date(fechaIngreso);
     const salida = new Date(fechaSalida);
-    const horasEstacionado = (salida - ingreso) / (1000 * 60 * 60);
+    const horasEstacionado = salida.getHours() - ingreso.getHours();
     console.log(horasEstacionado);
     return horasEstacionado * 10; 
 }

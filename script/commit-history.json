@@ -133,17 +133,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "e84bfdf0580f28ebf737f246db6ea959cd132001",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T02:30:57.000Z",
       "message": "feat: Calcula la tarifa base diaria para cualquier numeor de horas, no toma cuenta precio nocturno",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/e84bfdf0580f28ebf737f246db6ea959cd132001"
     },
     "stats": {
       "total": 14,
       "additions": 11,
       "deletions": 3,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 4,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T02:49:48.000Z",
+      "message": "refactor: Se mejoro la funcion de montoDia, el claculo de horas",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 2,
+      "additions": 1,
+      "deletions": 1,
       "date": "2025-09-11"
     },
     "coverage": 100,
