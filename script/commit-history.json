@@ -228,17 +228,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "6ec4c99bdaecb90795e1b4173f0ee52a960449a3",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T03:46:16.000Z",
       "message": "feat: Ahora toma en cuenta hora nocturna para varias horas, no combina con hora dia",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/6ec4c99bdaecb90795e1b4173f0ee52a960449a3"
     },
     "stats": {
       "total": 15,
       "additions": 13,
       "deletions": 2,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 7,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T04:01:26.000Z",
+      "message": "refact: Se paso el calculo de horas a otra funcion",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 15,
+      "additions": 10,
+      "deletions": 5,
       "date": "2025-09-11"
     },
     "coverage": 100,

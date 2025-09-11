@@ -7,11 +7,8 @@ function validarFechas(fechaIngreso, fechaSalida) {
     return "Error: La fecha de salida no puede ser anterior a la fecha de ingreso";  
 }
 
-function montoDia(fechaIngreso, fechaSalida) {
-    const ingreso = new Date(fechaIngreso);
-    const salida = new Date(fechaSalida);
+function calcularHoras(ingreso, salida) {
     let horasEstacionado;
-    
     if (salida.getHours() >= ingreso.getHours()) {
         horasEstacionado = salida.getHours() - ingreso.getHours();
     } else {
@@ -24,9 +21,17 @@ function montoDia(fechaIngreso, fechaSalida) {
 
     if( ingreso.getHours() >= 22 || ingreso.getHours() < 6 ){
         return horasEstacionado * 6; 
+    } else {
+        return horasEstacionado * 10; 
     }
+}
 
-    return horasEstacionado * 10; 
+function montoDia(fechaIngreso, fechaSalida) {
+    const ingreso = new Date(fechaIngreso);
+    const salida = new Date(fechaSalida);
+    let horasEstacionado = calcularHoras(ingreso, salida);
+
+    return horasEstacionado; 
 }
 
 export { validarFechas, montoDia };
