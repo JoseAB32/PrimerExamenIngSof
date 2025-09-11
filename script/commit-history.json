@@ -304,17 +304,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "2218c5140b12cdfaa2484eecfec46af81eb5f541",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T04:22:45.000Z",
       "message": "refact: Se modifico la interfaz, para que aparezcan tanto validacion como total",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/2218c5140b12cdfaa2484eecfec46af81eb5f541"
     },
     "stats": {
       "total": 15,
       "additions": 9,
       "deletions": 6,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 8,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T04:45:25.000Z",
+      "message": "feat: Se implemento checkbox, para ticket perido, de marcarse bloquea el formulario",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 13,
+      "additions": 12,
+      "deletions": 1,
       "date": "2025-09-11"
     },
     "coverage": 100,

@@ -6,10 +6,18 @@ const total = document.querySelector("#total-div");
 const validacion = document.querySelector("#validacion-div");
 const fechaIngreso = document.querySelector("#fechaIngreso");
 const fechaSalida = document.querySelector("#FechaSalida");
+const ticketPerdido = document.querySelector("#ticketPerdido");
+
+ticketPerdido.addEventListener("change", () => {
+  Array.from(form.elements).forEach(el => {
+    if (el.type !== "submit") {   
+      el.disabled = ticketPerdido.checked;
+    }
+  });
+});
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
-
   const fechaIngresoValue = fechaIngreso.value;
   const fechaSalidaValue = fechaSalida.value;
   validacion.textContent = validarFechas(fechaIngresoValue, fechaSalidaValue);
