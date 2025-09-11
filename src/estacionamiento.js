@@ -8,30 +8,30 @@ function validarFechas(fechaIngreso, fechaSalida) {
 }
 
 function calcularHoras(ingreso, salida) {
-    let horasEstacionado;
-    if (salida.getHours() >= ingreso.getHours()) {
-        horasEstacionado = salida.getHours() - ingreso.getHours();
-    } else {
-        horasEstacionado = (24 - ingreso.getHours()) + salida.getHours();   
+    let horasNocturnas = 0;
+    let horasDiurnas = 0;
+
+    let actual = new Date(ingreso);
+
+    while (actual < salida) { //Ya maneja los minutos al comparar la fehca en total, no solo la hora
+        let hora = actual.getHours();
+        if (hora >= 22 || hora < 6) {
+            horasNocturnas++;
+        } else {
+            horasDiurnas++;
+        }
+        actual.setHours(actual.getHours() + 1);
     }
 
-    if (salida.getMinutes() !== 0){
-        horasEstacionado = horasEstacionado + 1;
-    }
-
-    if( ingreso.getHours() >= 22 || ingreso.getHours() < 6 ){
-        return horasEstacionado * 6; 
-    } else {
-        return horasEstacionado * 10; 
-    }
+    return { horasNocturnas, horasDiurnas };
 }
 
 function montoDia(fechaIngreso, fechaSalida) {
     const ingreso = new Date(fechaIngreso);
     const salida = new Date(fechaSalida);
-    let horasEstacionado = calcularHoras(ingreso, salida);
+    let {horasNocturnas, horasDiurnas} = calcularHoras(ingreso, salida);
 
-    return horasEstacionado; 
+    return horasDiurnas * 10 + horasNocturnas * 6;    
 }
 
 export { validarFechas, montoDia };

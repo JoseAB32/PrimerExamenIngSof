@@ -247,12 +247,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "bc9c5cac9d6d67d480893a94aa8d5d4281b325c3",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T04:01:26.000Z",
       "message": "refact: Se paso el calculo de horas a otra funcion",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/bc9c5cac9d6d67d480893a94aa8d5d4281b325c3"
     },
     "stats": {
       "total": 15,
@@ -262,6 +262,25 @@
     },
     "coverage": 100,
     "test_count": 7,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T04:15:26.000Z",
+      "message": "feat: Ahora si combina horas diarias y Nocturnas, se cambio la logica, para qeu el calculo de horas, no calcule el precio, solo las horas, asi que es un refact incluido",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 36,
+      "additions": 20,
+      "deletions": 16,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 8,
     "failed_tests": 0,
     "conclusion": "success"
   }
