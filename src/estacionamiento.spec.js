@@ -32,5 +32,9 @@ describe("Estacionamiento", () => {
     it("Deberia poner combinar tarifas nocturnas y diurnas", () => {
        expect(montoTotal("2024-06-09T21:00", "2024-06-10T02:00")).toBe(34);
     });
+
+    it("Deberia cobrar 80 Bs si se perdio el ticket", () => {
+       expect(montoTotal("2024-06-09T10:00", "2024-06-09T11:00", true)).toBe(80);
+    });
 });
 

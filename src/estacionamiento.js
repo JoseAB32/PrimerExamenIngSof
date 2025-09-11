@@ -26,12 +26,16 @@ function calcularHoras(ingreso, salida) {
     return { horasNocturnas, horasDiurnas };
 }
 
-function montoTotal(fechaIngreso, fechaSalida) {
+function montoTotal(fechaIngreso, fechaSalida, ticketPerdido = false) {
     const ingreso = new Date(fechaIngreso);
     const salida = new Date(fechaSalida);
     let {horasNocturnas, horasDiurnas} = calcularHoras(ingreso, salida);
 
-    return horasDiurnas * 10 + horasNocturnas * 6;    
+    if(ticketPerdido) {
+        return 80;
+    } else {
+        return (horasDiurnas * 10) + (horasNocturnas * 6);
+    }   
 }
 
 export { validarFechas, montoTotal };

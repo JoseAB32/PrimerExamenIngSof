@@ -342,12 +342,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "e61f5dd5c7c1138061c24f74f5a327c0c715bc6e",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-11T04:49:49.000Z",
       "message": "refact: No se llama a avalidar fechas si se marca el checkbox",
-      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/e61f5dd5c7c1138061c24f74f5a327c0c715bc6e"
     },
     "stats": {
       "total": 8,
@@ -357,6 +357,25 @@
     },
     "coverage": 100,
     "test_count": 8,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-11T04:54:11.000Z",
+      "message": "feat: De eprderse el ticket, se cobra 80 de manera directa",
+      "url": "https://github.com/JoseAB32/PrimerExamenIngSof/commit/HEAD"
+    },
+    "stats": {
+      "total": 16,
+      "additions": 12,
+      "deletions": 4,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"
   }
