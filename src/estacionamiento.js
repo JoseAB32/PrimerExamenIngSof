@@ -26,23 +26,23 @@ function calcularHoras(ingreso, salida) {
     return { horasNocturnas, horasDiurnas };
 }
 
-function montoDia(horasDiurnas, horasNocturnas, ticketPerdido) {
+function montoDia(horasDiurnas, horasNocturnas) {
     let total = (horasDiurnas * 10) + (horasNocturnas * 6);
-    if(ticketPerdido) {
-        return 80;
+    if(total > 50) {
+        return 50;
     } else {
-        if(total > 50) {
-            return 50;
-        } else {
-            return total;
-        }
-    } 
+        return total;
+    }
+
 }
 
 function montoTotal(fechaIngreso, fechaSalida, ticketPerdido = false) {
     const ingreso = new Date(fechaIngreso);
     const salida = new Date(fechaSalida);
     let {horasNocturnas, horasDiurnas} = calcularHoras(ingreso, salida);
+    if (ticketPerdido) {
+        return  "Por Perdida de Ticket: 80"; 
+    }
 
     let res = ingreso.getDate()+"/"+ingreso.getMonth()+"/"+ingreso.getFullYear()+": "+ montoDia(horasDiurnas, horasNocturnas, ticketPerdido); 
     return res; 
